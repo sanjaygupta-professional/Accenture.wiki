@@ -1,5 +1,3 @@
-  
-
 # Assessment Framework for Change
 
 ## Core Assessment Dimensions
@@ -75,5 +73,8 @@
 - Timeline Constraints
 
 - Dependencies
+
+
+![](https://claude.site/artifacts/faad17c4-86ca-47c8-9fe4-08ff99b16938)
 
    �a��
