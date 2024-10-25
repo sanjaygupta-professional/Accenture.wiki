@@ -75,6 +75,7 @@
 - Dependencies
 
 
-![](https://claude.site/artifacts/faad17c4-86ca-47c8-9fe4-08ff99b16938)
+![image](https://github.com/user-attachments/assets/b8da6b1d-1aeb-4059-9e1b-f127a097b849)
+
 
    �a��
