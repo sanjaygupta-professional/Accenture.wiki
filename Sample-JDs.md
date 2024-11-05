@@ -159,3 +159,57 @@ As a Business Process Architect Manager, you will lead delivery teams in impleme
 - Problem-solving ability
 - Innovation mindset
 - Client-focused approach
+
+
+# Business Process Architect Roles
+
+## Senior Manager (Level 6)
+
+### Role Overview
+As a Senior Business Process Architect, you will lead strategic initiatives within Accenture's Business Agility Group, driving enterprise-wide transformation through innovative process architectures, technology enablement, and business capability enhancement. You will shape the practice vision, develop market-leading offerings, and guide teams in delivering high-value solutions to our clients.
+
+### Key Responsibilities - Strategic Leadership
+- Define and execute practice strategy aligned with Business Agility Group's Consulting/Advisory vision
+- Lead market research to identify trends, opportunities, and competitive positioning 
+- Develop and maintain strategic relationships with key stakeholders across business and technology
+- Create and evolve practice offerings based on market needs and technology trends
+- Drive innovation in solution development and delivery approaches
+
+### Skills Required
+
+#### Must Have
+- Expert level agile certification in any of the industry scaling frameworks (SAFe, LeSS, PMI-DA, Nexus, Scrum@Scale)
+- Atlassian tooling SME
+- Building proposals with implementation roadmap using Atlassian tools
+- Hands on experience with JIRA Implementation in a large scaled agile implementation
+
+#### Desirable
+- Knowledge of Agile lifecycle management tools
+- Comparison of ALM tools with pros & cons of each
+- Plugins for different purposes
+- Design thinking
+- Hands on with due-diligence assessment & recommendation with a transformation approach
+- Lean Six sigma
+- Improving flow with process efficiency
+- Translate outcomes into tangible dollar savings
+
+## Manager (Level 7)
+
+### Role Overview
+As a Business Process Architect Manager, you will lead delivery teams in implementing process transformation initiatives, working closely with clients to optimize their business processes through technology enablement and operational excellence. You will focus on execution excellence while contributing to practice development.
+
+### Key Responsibilities - Delivery Leadership
+- Lead implementation of business process consulting/advisory offerings initiatives
+- Manage teams and ensure quality outcomes
+- Establish and maintain project governance frameworks
+- Drive execution of transformation roadmaps
+- Ensure successful delivery of process improvement initiatives
+
+### Skills Required
+
+#### Must Have
+- Expert level agile certification in any of the industry scaling frameworks (SAFe, LeSS, PMI-DA, Nexus, Scrum@Scale)
+- Atlassian tooling SME
+
+#### Desirable
+- Knowledge of Agile lifecycle management tools
