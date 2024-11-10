@@ -211,4 +211,4 @@ graph TD
 - Cross-cultural effectiveness
 - Distributed delivery expertise
 
-For detailed implementation guides and resources, see: [Implementation Guide](Borderless Delivery Model ‐ Implementation Guide & Resources)
+For detailed implementation guides and resources, see: [Implementation Guide]
