@@ -1,5 +1,5 @@
 # Borderless Delivery Model
-## Transforming Global Delivery Through Seamless Integration [Borderless Delivery Model ‐ Visualization](X)
+## Transforming Global Delivery Through Seamless Integration ([[Borderless Delivery Model ‐ Visualization]])
 
 ### Value Proposition
 Transform your delivery capabilities by breaking down geographical barriers and creating truly integrated global teams. Our Borderless Delivery Model revolutionizes how organizations operate through:
