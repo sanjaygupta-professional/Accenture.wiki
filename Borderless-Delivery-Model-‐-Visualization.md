@@ -3,7 +3,7 @@
 ## Model Overview
 
 ```mermaid
-flowchart TD
+flowchart LR
     BDM[Borderless Delivery Model] --> VTA[Virtual Team Architecture]
     BDM --> GRO[Global Resource Optimization]
     BDM --> CIF[Cultural Integration Framework]
@@ -29,7 +29,8 @@ flowchart TD
 ## Implementation Process
 
 ```mermaid
-flowchart LR
+flowchart TD
+
     A[Assessment] --> B[Design]
     B --> C[Implementation]
     C --> D[Optimization]
@@ -38,7 +39,7 @@ flowchart LR
     A1[Gap Analysis] --> A2[Requirements]
     A2 --> A3[Planning]
     end
-    
+
     subgraph Design Phase
     B1[Architecture] --> B2[Framework]
     B2 --> B3[Protocols]
@@ -53,12 +54,14 @@ flowchart LR
     D1[Monitor] --> D2[Improve]
     D2 --> D3[Scale]
     end
+
+    
 ```
 
 ## Communication Framework
 
 ```mermaid
-flowchart TD
+flowchart LR
     COM[Communication Types] --> SYNC[Synchronous]
     COM --> ASYNC[Asynchronous]
     
@@ -74,7 +77,7 @@ flowchart TD
 ## Governance Structure
 
 ```mermaid
-flowchart TB
+flowchart LR
     SL[Strategic Level] --> TL[Tactical Level]
     TL --> OL[Operational Level]
     
@@ -93,7 +96,7 @@ flowchart TB
 ## Value Realization Matrix
 
 ```mermaid
-flowchart TD
+flowchart LR
     VR[Value Realization] --> BV[Business Value]
     VR --> TV[Team Value]
     VR --> PV[Process Value]
@@ -114,7 +117,7 @@ flowchart TD
 ## Skills Framework
 
 ```mermaid
-flowchart TD
+flowchart LR
     SF[Skills Framework] --> TS[Technical Skills]
     SF --> PS[Process Skills]
     SF --> SS[Soft Skills]
