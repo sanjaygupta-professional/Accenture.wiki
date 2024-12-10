@@ -213,13 +213,13 @@ Programs that identify and reward high-performing teams and individuals to motiv
 
 Dependencies Map:
 
-Performance gap analysis → KPI/evaluation framework
-Tool selection → Manager/team training
-Feedback systems → Recognition programs
-Analytics implementation → Process optimization
-Pilot completion → Global rollout
-Metrics tracking → Performance refinement
-Change adoption → Cultural transformation
+* Performance gap analysis → KPI/evaluation framework
+* Tool selection → Manager/team training
+* Feedback systems → Recognition programs
+* Analytics implementation → Process optimization
+* Pilot completion → Global rollout
+* Metrics tracking → Performance refinement
+* Change adoption → Cultural transformation
 
 ---
 
