@@ -1,14 +1,6 @@
 # Operating Model Architect Competency Assessment - Level P1
 ## Domain: Customer Experience
 
-### Assessment Overview
-**Level**: P1 (Foundation)  
-**Focus Area**: Customer Experience Capabilities  
-**Time**: 20 minutes  
-**Questions**: 10  
-**Format**: Multiple Choice (Single Answer)  
-**Passing Score**: 70% (7/10)
-
 ---
 
 ### Question 1: Value Stream Definition
