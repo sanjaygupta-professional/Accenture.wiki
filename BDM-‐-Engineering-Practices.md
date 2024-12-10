@@ -288,6 +288,23 @@ A structured framework to integrate advanced engineering tools, practices, and m
 <li>Quarterly engineering performance reports.</li>
 </ul>
 <hr>
+
+
+<hr>
+<h4><strong>Dependencies Mapping - Engineering Practices</strong></h4>
+<ul>
+<li>Baseline assessment → Governance structure </li>
+<li>Tool infrastructure → Pilot execution </li>
+<li>Core team readiness → Engineering practices adoption </li>
+<li>Security framework → Compliance validation </li>
+<li>Monitoring systems → Performance optimization </li>
+<li>Metrics tracking → Performance refinement </li>
+</ul>
+<hr>
+
+
+
+
 <p>Continue to the next slide for the <strong>Governance Framework</strong>.</p>
 
 <hr>
