@@ -214,6 +214,17 @@ A systematic process for capturing, validating, and disseminating proven practic
 - Expand cross-border knowledge integration  
 - Launch continuous improvement programs  
 
+Dependencies Map:
+
+* Knowledge audit → Governance framework
+* Platform readiness → Repository implementation
+* Champion onboarding → Training Effectiveness
+* Tool configuration → Knowledge capture
+* Pilot validation → Best practices rollout
+* Analytics activation → Process optimization
+* Knowledge integration → Cross-border scaling
+* Continuous feedback → Program refinement
+
 ---
 
 ---
