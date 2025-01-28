@@ -3,7 +3,7 @@ Let me create a visualization using ASCII art first to lay out a clear Impact vs
 ```
 HIGH IMPACT             ^
                        |
-    QUICK WINS         |    MAJOR PROJECTS
+    QUICK WINS         |    PROJECT
                        |
 [Structured Planning]  |  [Cross-functional Working]
 [Working Agreements]   |  [Product Strategy/Vision]
@@ -27,7 +27,7 @@ Detailed Analysis by Quadrant:
 - Working Agreements: Can be implemented quickly with immediate team adoption
 - Documentation: Immediate control area with clear improvement paths
 
-2. MAJOR PROJECTS (High Impact, High Effort)
+2. PROJECTS (High Impact, High Effort)
 - Cross-functional Working: Critical for delivery but requires significant organizational change
 - Product Strategy/Vision: Essential for direction but needs extensive stakeholder alignment
 - Quality & Testing: Fundamental for product success but requires substantial process changes
@@ -45,7 +45,7 @@ Rationale for Placement:
 High Impact/Low Effort (Quick Wins):
 These themes can be addressed primarily within the product management team's control and show immediate benefits in daily operations. They build on existing successes or require minimal external dependencies.
 
-High Impact/High Effort (Major Projects):
+High Impact/High Effort (Projects):
 These themes are fundamental to product success but require significant cross-organizational effort, stakeholder alignment, and sustained investment of time and resources.
 
 Low Impact/Low Effort (Fill-In):
